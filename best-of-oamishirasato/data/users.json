@@ -1,0 +1,8 @@
+[
+  { "id": "u1", "name": "みなと", "avatar": "https://picsum.photos/seed/user-minato/100/100", "bio": "白里海岸の朝日を撮るのが好きです。" },
+  { "id": "u2", "name": "さくら", "avatar": "https://picsum.photos/seed/user-sakura/100/100", "bio": "市内の桜スポットを巡っています。" },
+  { "id": "u3", "name": "たかし", "avatar": "https://picsum.photos/seed/user-takashi/100/100", "bio": "神社・仏閣めぐりが趣味です。" },
+  { "id": "u4", "name": "ひまり", "avatar": "https://picsum.photos/seed/user-himari/100/100", "bio": "季節の花と空を撮っています。" },
+  { "id": "u5", "name": "けんた", "avatar": "https://picsum.photos/seed/user-kenta/100/100", "bio": "グルメ写真多めです。" },
+  { "id": "u6", "name": "あおい", "avatar": "https://picsum.photos/seed/user-aoi/100/100", "bio": "公園と自然が好きです。" }
+]

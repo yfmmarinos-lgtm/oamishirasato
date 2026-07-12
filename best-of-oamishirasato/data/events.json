@@ -1,0 +1,47 @@
+[
+  {
+    "id": "e1",
+    "title": "白里海岸 夏祭り花火大会",
+    "image": "https://images.unsplash.com/photo-1753581222172-9479df352d48?auto=format&fit=crop&w=1200&q=80",
+    "date": "2026-08-01",
+    "location": "白里海岸",
+    "description": "九十九里の海を舞台にした夏の花火大会。約3,000発の花火が夜空と海面を彩ります。屋台も多数出店予定です。",
+    "category": "イベント"
+  },
+  {
+    "id": "e2",
+    "title": "小中池公園 桜まつり",
+    "image": "https://images.unsplash.com/photo-1743040510298-f5fe48880720?auto=format&fit=crop&w=1200&q=80",
+    "date": "2026-04-04",
+    "location": "小中池公園",
+    "description": "満開の桜並木の下で開催されるお花見イベント。夜間はライトアップも実施され、多くの来場者で賑わいます。",
+    "category": "イベント"
+  },
+  {
+    "id": "e3",
+    "title": "大網白里フォトウォーク",
+    "image": "https://images.unsplash.com/photo-1495558643896-63d5edbe0771?auto=format&fit=crop&w=1200&q=80",
+    "date": "2026-09-13",
+    "location": "市内一円（集合：大網駅前）",
+    "description": "本サイト「BEST OF 大網白里市」連動企画。市内の撮影スポットを巡りながら写真を投稿するフォトウォークイベントです。",
+    "category": "イベント"
+  },
+  {
+    "id": "e4",
+    "title": "秋のひまわり収穫祭",
+    "image": "https://images.unsplash.com/photo-1597848212624-a19eb35e2651?auto=format&fit=crop&w=1200&q=80",
+    "date": "2026-09-27",
+    "location": "みずほ台ひまわり畑",
+    "description": "地元農家による収穫体験や直売会を開催。採れたての野菜やひまわりの種の販売も予定しています。",
+    "category": "キャンペーン"
+  },
+  {
+    "id": "e5",
+    "title": "増穂北日枝神社 秋季例大祭",
+    "image": "https://images.unsplash.com/photo-1759339645664-9b9c15d70b56?auto=format&fit=crop&w=1200&q=80",
+    "date": "2026-10-18",
+    "location": "増穂北日枝神社",
+    "description": "地域に伝わる伝統的な例大祭。神輿の巡行や奉納演芸が行われ、多くの地元住民で賑わいます。",
+    "category": "イベント"
+  }
+]

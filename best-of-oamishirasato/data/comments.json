@@ -1,0 +1,7 @@
+[
+  { "id": "c1", "photoId": "p1", "userName": "さくら", "userAvatar": "https://picsum.photos/seed/user-sakura/100/100", "text": "色合いがきれいすぎます…！何時頃撮影されましたか？", "postedAt": "2026-06-28" },
+  { "id": "c2", "photoId": "p1", "userName": "けんた", "userAvatar": "https://picsum.photos/seed/user-kenta/100/100", "text": "白里の朝日、実際に見たくなりました。", "postedAt": "2026-06-29" },
+  { "id": "c3", "photoId": "p2", "userName": "みなと", "userAvatar": "https://picsum.photos/seed/user-minato/100/100", "text": "桜のトンネル、圧巻ですね。来年行ってみます！", "postedAt": "2026-04-04" },
+  { "id": "c4", "photoId": "p3", "userName": "ひまり", "userAvatar": "https://picsum.photos/seed/user-himari/100/100", "text": "灯篭の灯りが幻想的です。", "postedAt": "2026-05-13" },
+  { "id": "c5", "photoId": "p8", "userName": "あおい", "userAvatar": "https://picsum.photos/seed/user-aoi/100/100", "text": "去年見に行きました！今年も楽しみです。", "postedAt": "2026-08-02" }
+]

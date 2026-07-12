@@ -1,0 +1,12 @@
+[
+  { "slug": "sea", "name": "海", "icon": "waves", "color": "sea" },
+  { "slug": "sunset", "name": "夕日", "icon": "sun", "color": "sun" },
+  { "slug": "nature", "name": "自然", "icon": "trees", "color": "nature" },
+  { "slug": "flower", "name": "桜・花", "icon": "flower", "color": "flower" },
+  { "slug": "shrine", "name": "神社・仏閣", "icon": "landmark", "color": "shrine" },
+  { "slug": "park", "name": "公園", "icon": "tree", "color": "park" },
+  { "slug": "gourmet", "name": "グルメ", "icon": "utensils", "color": "gourmet" },
+  { "slug": "event", "name": "イベント", "icon": "sparkles", "color": "event" },
+  { "slug": "spot", "name": "穴場", "icon": "map-pin", "color": "spot" },
+  { "slug": "other", "name": "その他", "icon": "grid", "color": "spot" }
+]

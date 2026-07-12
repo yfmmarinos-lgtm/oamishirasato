@@ -1,0 +1,9 @@
+run = "npm install && npx next dev -H 0.0.0.0 -p ${PORT:-3000}"
+entrypoint = "app/page.tsx"
+
+[env]
+NEXT_TELEMETRY_DISABLED = "1"
+
+[[ports]]
+localPort = 3000
+externalPort = 80
